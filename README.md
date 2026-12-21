@@ -396,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0173-binary-search-tree-iterator](https://github.com/Sheavyasree/https-github.com-Sheavyasree-Leetcode-/tree/master/0173-binary-search-tree-iterator) |
 | [0222-count-complete-tree-nodes](https://github.com/Sheavyasree/https-github.com-Sheavyasree-Leetcode-/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/Sheavyasree/https-github.com-Sheavyasree-Leetcode-/tree/master/0226-invert-binary-tree) |
+| [0872-leaf-similar-trees](https://github.com/Sheavyasree/https-github.com-Sheavyasree-Leetcode-/tree/master/0872-leaf-similar-trees) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Sheavyasree/https-github.com-Sheavyasree-Leetcode-/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -421,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0173-binary-search-tree-iterator](https://github.com/Sheavyasree/https-github.com-Sheavyasree-Leetcode-/tree/master/0173-binary-search-tree-iterator) |
 | [0222-count-complete-tree-nodes](https://github.com/Sheavyasree/https-github.com-Sheavyasree-Leetcode-/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/Sheavyasree/https-github.com-Sheavyasree-Leetcode-/tree/master/0226-invert-binary-tree) |
+| [0872-leaf-similar-trees](https://github.com/Sheavyasree/https-github.com-Sheavyasree-Leetcode-/tree/master/0872-leaf-similar-trees) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Sheavyasree/https-github.com-Sheavyasree-Leetcode-/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 ## Depth-First Search
 |  |
@@ -434,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/Sheavyasree/https-github.com-Sheavyasree-Leetcode-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0200-number-of-islands](https://github.com/Sheavyasree/https-github.com-Sheavyasree-Leetcode-/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Sheavyasree/https-github.com-Sheavyasree-Leetcode-/tree/master/0226-invert-binary-tree) |
+| [0872-leaf-similar-trees](https://github.com/Sheavyasree/https-github.com-Sheavyasree-Leetcode-/tree/master/0872-leaf-similar-trees) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Sheavyasree/https-github.com-Sheavyasree-Leetcode-/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 ## Greedy
 |  |
